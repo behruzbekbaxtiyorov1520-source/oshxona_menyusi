@@ -17,3 +17,7 @@ def hisobla(buyurtmalar):
     for taom in buyurtmalar:
         jami += menyu.get(taom.lower(), 0)
     return jami
+
+
+def chegirmali_narx(summa, foiz):
+    return int(summa * (1 - foiz / 100))
