@@ -8,3 +8,6 @@ menyu = {
 def menyuni_korsat():
     for taom, narx in menyu.items():
         print(f"{taom}: {narx} so'm")
+
+def taom_qosh(nomi, narx):
+    menyu[nomi.lower()] = narx
