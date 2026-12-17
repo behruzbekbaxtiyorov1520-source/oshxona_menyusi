@@ -11,3 +11,9 @@ def menyuni_korsat():
 
 def taom_qosh(nomi, narx):
     menyu[nomi.lower()] = narx
+
+def hisobla(buyurtmalar):
+    jami = 0
+    for taom in buyurtmalar:
+        jami += menyu.get(taom.lower(), 0)
+    return jami
